@@ -1,3 +1,13 @@
+# Fana Cafe — migration workspace
+
+**Current direction:** React + Vite frontend, FastAPI backend, and a standalone PostgreSQL database.
+
+This repository contains the new migration scaffold under `frontend/` and `backend/`. The original Next.js/Supabase implementation is retained in the root `src/` and `supabase/` directories as a reference while its features are ported. It has **not** yet been fully replaced. See [MIGRATION_STATUS.md](MIGRATION_STATUS.md) for the exact completion status and [MIGRATION_PLAN.md](MIGRATION_PLAN.md) for the safe data-migration plan.
+
+> Do not deploy this as a finished replacement yet: the production database, data migration, complete business APIs, full React screens, and end-to-end tests are still outstanding.
+
+---
+
 # Fana Cafe
 
 Ordering and café-operations app for residents on floors 4–10. Built with Next.js 15 App Router, TypeScript, Tailwind CSS, Supabase Postgres, Supabase Auth and Row Level Security.
