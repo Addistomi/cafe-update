@@ -1,0 +1,13 @@
+node_modules
+.next
+.env
+.env.local
+next-env.d.ts
+tsconfig.tsbuildinfo
+
+# Python backend
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
